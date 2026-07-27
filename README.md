@@ -14,7 +14,7 @@ The benchmark recognition models utilized in the paper are **not** provided, how
 
 The associated paper was accepted at the *Sustainable Pattern Recognition & Pattern Recognition for Environment* Workshop at the *International Conference on Pattern Recognition (ICPR) 2026*. 
 
-The paper which provides more information can be found here: [To-be-added-after-final-publication].
+The paper which provides more information can be found here: [Pre-Print] (https://arxiv.org/abs/2607.22071)
 
 The rest of this readme is structured as follows:
 - [Install](#install)
@@ -199,7 +199,15 @@ The benchmark results regarding the **identification scenarios** of the baseline
 
 ## Citation
 
-To be added upon final publication.
+> @misc{huber2026recowgnitionrealisticbiometricbenchmark,
+      title={ReCowGnition: A Realistic Biometric Benchmark for Cow Face Recognition}, 
+      author={Marco Huber and Marco Kiesewalter and Judith Louise Pieper and Bastian Kubsch and Naser Damer},
+      year={2026},
+      eprint={2607.22071},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.22071}, 
+}
 
 ## License
 
