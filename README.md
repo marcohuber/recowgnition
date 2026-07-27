@@ -14,7 +14,7 @@ The benchmark recognition models utilized in the paper are **not** provided, how
 
 The associated paper was accepted at the *Sustainable Pattern Recognition & Pattern Recognition for Environment* Workshop at the *International Conference on Pattern Recognition (ICPR) 2026*. 
 
-The paper which provides more information can be found here: [Pre-Print] (https://arxiv.org/abs/2607.22071)
+The paper which provides more information can be found here: [Pre-Print](https://arxiv.org/abs/2607.22071)
 
 The rest of this readme is structured as follows:
 - [Install](#install)
